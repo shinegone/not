@@ -1,0 +1,15 @@
+proxies:
+  - name: "My-Reality-Node"
+    type: vless
+    server: 8.218.119.193
+    port: 443
+    uuid: 931c7513-a042-40b9-bc94-f46ef086c7d3
+    network: tcp
+    tls: true
+    udp: true
+    flow: "xtls-rprx-vision"
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: "UCD3grET01r1jqPJwIya8ri7ToRjFtS39xQ9JglrDWo"
+      short-id: "931c7513"
+    servername: www.apple.com
